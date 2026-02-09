@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f2ef" />
+      <stop offset="100%" stop-color="#d7c6ba" />
+    </linearGradient>
+  </defs>
+  <rect width="360" height="460" rx="28" fill="#ffffff" />
+  <rect x="16" y="16" width="328" height="428" rx="24" fill="url(#bg5)" />
+  <circle cx="180" cy="165" r="58" fill="#c8b4a8" />
+  <path d="M92 338 C124 266 150 236 180 236 C210 236 236 266 268 338" fill="#b79f93" />
+  <rect x="110" y="300" width="140" height="90" rx="40" fill="#d0bfb5" />
+  <text x="180" y="420" text-anchor="middle" font-family="Manrope, sans-serif" font-size="20" letter-spacing="0.2em" fill="#6f5b52">ОТ</text>
+</svg>
