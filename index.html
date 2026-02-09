@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Экспертная сеть фаллопротезирования</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a class="logo" href="#top">
+          <span>Экспертная сеть</span>
+          <strong>фаллопротезирования</strong>
+        </a>
+        <nav class="nav">
+          <a href="#procedure">О процедуре</a>
+          <a href="#implants">Импланты</a>
+          <a href="#path">Путь</a>
+          <a href="#doctors">Врачи</a>
+          <a href="#privacy">Конфиденциальность</a>
+          <a href="#contact">Контакт</a>
+        </nav>
+        <div class="header__actions">
+          <button class="btn btn--ghost" data-whatsapp="header">Написать анонимно</button>
+          <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="mobile-menu__top">
+        <span class="mobile-menu__logo">MEDSI BEAUTY / inspired</span>
+        <button class="mobile-menu__close" aria-label="Закрыть меню">×</button>
+      </div>
+      <div class="mobile-menu__actions">
+        <button class="btn btn--ghost" data-whatsapp="mobile">Написать анонимно</button>
+        <button class="btn btn--pill" data-whatsapp="mobile">WhatsApp</button>
+      </div>
+      <nav class="mobile-menu__nav">
+        <a href="#procedure">О процедуре</a>
+        <a href="#implants">Импланты</a>
+        <a href="#path">Путь</a>
+        <a href="#doctors">Врачи</a>
+        <a href="#privacy">Конфиденциальность</a>
+        <a href="#contact">Контакт</a>
+      </nav>
+      <div class="mobile-menu__footer">
+        <span>100% конфиденциальность обращения</span>
+      </div>
+    </div>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__content">
+          <div class="hero__intro">
+            <span class="breadcrumb">Главная / Услуга</span>
+            <h1>ФАЛЛОПРОТЕЗИРОВАНИЕ</h1>
+            <p class="subtitle">Отобранные врачи. Сертифицированные импланты (США). Конфиденциальность обращения.</p>
+            <div class="hero__actions">
+              <button class="btn btn--primary" data-whatsapp="hero">Написать анонимно в WhatsApp</button>
+              <span class="micro">Без формы. Без звонков. Конфиденциально.</span>
+            </div>
+          </div>
+          <div class="hero__tiles">
+            <article class="tile">
+              <div class="tile__icon">→</div>
+              <p>Экспертный отбор врачей</p>
+            </article>
+            <article class="tile">
+              <div class="tile__icon">→</div>
+              <p>Импланты <span data-brand="text">BRAND_NAME_HERE</span></p>
+            </article>
+            <article class="tile">
+              <div class="tile__icon">→</div>
+              <p>100% конфиденциальность обращения</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--lined" id="procedure">
+        <div class="container split">
+          <div class="split__left">
+            <span class="eyebrow">О процедуре —</span>
+            <h2>СПОКОЙНОЕ И ПОНЯТНОЕ ОБЪЯСНЕНИЕ</h2>
+          </div>
+          <div class="split__right">
+            <p>
+              Фаллопротезирование — это хирургическая методика, которая применяется при стойких нарушениях эректильной функции,
+              когда консервативные методы не дают результата. Процедура подбирается индивидуально, с учётом медицинских показаний
+              и общего состояния пациента.
+            </p>
+            <p>
+              Мы представляем сеть отобранных врачей в разных городах. Каждый специалист работает по единому стандарту,
+              использует сертифицированные американские импланты и следует протоколам безопасности.
+            </p>
+            <p>
+              Стоимость определяется индивидуально после консультации. Цены на сайте не указываем.
+            </p>
+            <button class="btn btn--ghost">Узнать больше</button>
+          </div>
+        </div>
+        <div class="container faq">
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">Как проходит первичное общение?</button>
+            <div class="faq__answer">Мы отвечаем в WhatsApp, задаём только необходимые вопросы и согласуем удобный формат консультации.</div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">Можно ли обратиться анонимно?</button>
+            <div class="faq__answer">Да, 100% конфиденциальность обращения — один из ключевых стандартов сети.</div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">Какие импланты используются?</button>
+            <div class="faq__answer">Только сертифицированные американские импланты, модель подбирается индивидуально.</div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">Нужны ли обследования?</button>
+            <div class="faq__answer">Да, список исследований формируется врачом с учётом здоровья и анамнеза пациента.</div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">Как быстро можно получить консультацию?</button>
+            <div class="faq__answer">В большинстве случаев мы отвечаем в течение рабочего дня.</div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">Можно ли выбрать врача в своём городе?</button>
+            <div class="faq__answer">Да, мы подбираем специалиста из сети отобранных врачей, исходя из города и запроса.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="fit">
+        <div class="container cards-2">
+          <article class="card">
+            <h3>Когда рассматривают</h3>
+            <ul>
+              <li>Стойкие нарушения эрекции при хронических заболеваниях.</li>
+              <li>Неэффективность медикаментозной терапии.</li>
+              <li>После травм или операций, влияющих на функцию.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Когда нужен другой путь</h3>
+            <ul>
+              <li>Наличие противопоказаний, выявленных на консультации.</li>
+              <li>Временные нарушения, поддающиеся консервативному лечению.</li>
+              <li>Необходимость дообследования перед решением.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="note">Окончательное решение — после консультации со специалистом.</p>
+      </section>
+
+      <section class="section section--taupe" id="implants">
+        <div class="section__bg" aria-hidden="true"></div>
+        <div class="container">
+          <div class="section__head">
+            <h2>ИМПЛАНТЫ <span data-brand="text">BRAND_NAME_HERE</span></h2>
+            <p>Сертифицированные американские импланты. Подбор модели — индивидуален.</p>
+            <button class="btn btn--ghost" data-scroll="#how-it-works">Принцип работы</button>
+          </div>
+          <div class="implants">
+            <article class="implant">
+              <img src="assets/implant-1.svg" alt="Имплант модель One" />
+              <h4>Model One</h4>
+              <p>Компактный гидравлический механизм, мягкий контур, стабильный результат.</p>
+            </article>
+            <article class="implant">
+              <img src="assets/implant-2.svg" alt="Имплант модель Two" />
+              <h4>Model Two</h4>
+              <p>Трёхкомпонентная система для индивидуальной настройки уровня жёсткости.</p>
+            </article>
+            <article class="implant">
+              <img src="assets/implant-3.svg" alt="Имплант модель Three" />
+              <h4>Model Three</h4>
+              <p>Универсальная модель для устойчивого контроля и комфорта в быту.</p>
+            </article>
+          </div>
+          <div class="how" id="how-it-works">
+            <div class="how__step">
+              <span>01</span>
+              <p>Надёжные материалы, рассчитанные на длительный срок службы.</p>
+            </div>
+            <div class="how__step">
+              <span>02</span>
+              <p>Компактное размещение элементов и индивидуальная настройка.</p>
+            </div>
+            <div class="how__step">
+              <span>03</span>
+              <p>Контроль и управляемость без видимых внешних элементов.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--lined" id="path">
+        <div class="container">
+          <div class="section__head">
+            <span class="eyebrow">Путь пациента —</span>
+            <h2>АККУРАТНЫЙ И ПОНЯТНЫЙ ПРОЦЕСС</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline__item">
+              <div class="timeline__icon">✦</div>
+              <div>
+                <h4>Анонимное обращение в WhatsApp</h4>
+                <p>Вы описываете ситуацию в свободной форме. 100% конфиденциальность обращения.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__icon">✦</div>
+              <div>
+                <h4>Подбор врача и города</h4>
+                <p>Согласуем специалиста из сети отобранных врачей.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__icon">✦</div>
+              <div>
+                <h4>Первичная консультация</h4>
+                <p>Разбор медицинской истории и оценка показаний.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__icon">✦</div>
+              <div>
+                <h4>Диагностика и обследования</h4>
+                <p>Подбираем нужный минимум анализов и исследований.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__icon">✦</div>
+              <div>
+                <h4>Выбор модели импланта</h4>
+                <p>Только сертифицированные американские импланты.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__icon">✦</div>
+              <div>
+                <h4>Операция и наблюдение</h4>
+                <p>Чёткий протокол послеоперационного контроля.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--taupe" id="doctors">
+        <div class="section__bg section__bg--soft" aria-hidden="true"></div>
+        <div class="container doctors-hero">
+          <div class="doctors-hero__info">
+            <div class="segmented">
+              <button class="segmented__item segmented__item--active">Врачи</button>
+              <button class="segmented__item" disabled>Импланты</button>
+            </div>
+            <p class="eyebrow">Сеть отобранных врачей</p>
+            <h2 class="doctor-name" data-doctor-name>Доктор</h2>
+            <p class="doctor-title" data-doctor-title></p>
+            <div class="doctor-meta" data-doctor-meta></div>
+            <div class="doctor-actions">
+              <button class="btn btn--primary" data-whatsapp="doctor">Написать анонимно</button>
+              <button class="btn btn--ghost">Профиль врача</button>
+            </div>
+            <a class="link" href="#doctor-grid">Все врачи →</a>
+          </div>
+          <div class="doctors-hero__media">
+            <div class="carousel-controls">
+              <button class="circle-btn" id="doctorPrev" aria-label="Предыдущий врач">←</button>
+              <button class="circle-btn" id="doctorNext" aria-label="Следующий врач">→</button>
+            </div>
+            <div class="doctor-cards">
+              <div class="doctor-card" data-doctor-photo></div>
+              <div class="doctor-card" data-doctor-photo-secondary></div>
+            </div>
+          </div>
+        </div>
+        <div class="container doctor-grid" id="doctor-grid">
+          <div class="doctor-grid__head">
+            <h3>Все врачи сети</h3>
+            <select id="cityFilter" aria-label="Фильтр по городу">
+              <option value="all">Все города</option>
+            </select>
+          </div>
+          <div class="doctor-grid__list" id="doctorList"></div>
+        </div>
+      </section>
+
+      <section class="section" id="privacy">
+        <div class="container privacy">
+          <div class="privacy__headline">100% конфиденциальность обращения</div>
+          <ul class="checklist">
+            <li>Без лишних данных и документов на этапе первого обращения.</li>
+            <li>Можно без звонков — только WhatsApp.</li>
+            <li>По вашему темпу и в удобное время.</li>
+            <li>Данные пациента не передаются третьим лицам.</li>
+            <li>Согласование врача и города без давления.</li>
+            <li>Конфиденциальность обращения повторяем на каждом этапе.</li>
+          </ul>
+          <button class="btn btn--primary" data-whatsapp="privacy">Написать анонимно в WhatsApp</button>
+        </div>
+      </section>
+
+      <section class="section section--taupe" id="contact">
+        <div class="section__bg" aria-hidden="true"></div>
+        <div class="container contact">
+          <div>
+            <h3>Напишите в WhatsApp</h3>
+            <p class="contact__phone">+7 (XXX) XXX-XX-XX</p>
+            <button class="btn btn--primary" data-whatsapp="contact">Написать анонимно</button>
+          </div>
+          <div>
+            <h4>Как мы отвечаем</h4>
+            <p>Задаём только необходимые вопросы, объясняем следующий шаг и даём ориентиры по подготовке.</p>
+          </div>
+          <div>
+            <h4>Если вы из другого города</h4>
+            <p>Подберём врача из сети и при необходимости согласуем визит.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <p>Информация носит ознакомительный характер и не является медицинской консультацией. Не является публичной офертой.</p>
+          <button class="link" id="openPolicy">Политика конфиденциальности</button>
+        </div>
+        <div class="footer__links">
+          <a href="#procedure">О процедуре</a>
+          <a href="#implants">Импланты</a>
+          <a href="#path">Путь</a>
+          <a href="#doctors">Врачи</a>
+        </div>
+        <div class="footer__contact">
+          <span>WhatsApp</span>
+          <button class="btn btn--ghost" data-whatsapp="footer">Написать анонимно</button>
+        </div>
+      </div>
+    </footer>
+
+    <button class="floating" data-whatsapp="floating" aria-label="Написать в WhatsApp">
+      <span>✈</span>
+    </button>
+  </div>
+
+  <div class="modal" id="policyModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__content">
+      <div class="modal__head">
+        <h3>Политика конфиденциальности</h3>
+        <button class="modal__close" aria-label="Закрыть">×</button>
+      </div>
+      <div class="modal__body">
+        <p>Мы бережно относимся к вашей информации и используем её только для связи по вашему запросу.</p>
+        <p>Данные не передаются третьим лицам, а переписка остаётся конфиденциальной.</p>
+        <p>Подробный текст будет предоставлен по запросу. Сейчас важно: 100% конфиденциальность обращения.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
